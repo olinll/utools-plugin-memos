@@ -1,0 +1,20 @@
+{
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "features": [
+    {
+      "code": "memos",
+      "explain": "快速发布 Memos",
+      "cmds": [
+        "Memos",
+        "memos",
+        "笔记",
+        "记录"
+      ]
+    }
+  ]
+}
